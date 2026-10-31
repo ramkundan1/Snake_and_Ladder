@@ -1,0 +1,23 @@
+# build output
+obj/
+bin/
+
+# saved game (contains player names) and my backup copies
+savegame.txt
+*.backup*
+
+# macOS
+.DS_Store
+.vscode/
+
+# images the game no longer uses
+assets/sprites/player1.png
+assets/sprites/player2.png
+assets/sprites/player3.png
+assets/sprites/player4.png
+assets/sprites/player1 2.png
+assets/sprites/knight_*.png
+assets/sprites/wizard_*.png
+assets/sprites/gun.png
+assets/sprites/dice3d.png
+assets/sprites/preview.png

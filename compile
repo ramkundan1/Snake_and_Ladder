@@ -1,0 +1,6 @@
+#!/bin/bash
+# Compile
+set -e  # exit on error
+make ram
+echo "Building the project..."
+make all

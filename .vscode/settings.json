@@ -1,0 +1,6 @@
+{
+    "C_Cpp.default.includePath": [
+        "SFML/include"
+    ],
+    "C_Cpp.default.configurationProvider": "ms-vscode.makefile-tools",
+}

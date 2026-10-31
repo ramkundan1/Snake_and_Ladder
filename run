@@ -1,0 +1,6 @@
+#!/bin/bash
+# Run
+set -e  # exit on error
+export DYLD_LIBRARY_PATH=./SFML/lib:$DYLD_LIBRARY_PATH
+echo "Running the project..."
+./bin/myapp "$@"
